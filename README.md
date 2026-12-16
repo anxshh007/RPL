@@ -6,7 +6,6 @@
 RepoPilot AI is an impact-aware, editor-native coding agent for VS Code. It plans multi-file changes with one central TrueForge agent harness, computes predicted blast radius (**ImpactLens**) before editing, lets you review and accept/reject diffs hunk-by-hunk with zero silent writes, and executes verification tests (**TestSheriff**) post-apply.
 
 ---
-
 ## Declared Starting Point
 - **Origin:** Built from scratch.
 - **Upstream Repository & Commit:** None (clean architecture developed for the TrueFoundry Forge-a-thon).
